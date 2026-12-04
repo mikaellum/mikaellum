@@ -363,7 +363,7 @@ The capstone brings the program's embedded systems, signal processing, machine l
 
 ## Education
 
-- **Dartmouth College** — M.Eng. Computer Engineering (Part-Time, In Progress), Mar 2025 – Mar 2027  
+- **Dartmouth College** — M.Eng. Computer Engineering, Mar 2025 – Mar 2027  
   Featured: *[How Mikael Asfaw Used Dartmouth’s Online M.Eng. to Bridge Hardware, Software, and AI](https://blog.coursera.org/stories/how-mikael-asfaw-used-dartmouths-online-meng-to-bridge-hardware-software-and-ai/)*
 - **University of Southern California** — M.S. Mechanical Engineering, Aug 2012 – May 2013
 - **University of Southern California** — B.S. Mechanical Engineering, Aug 2008 – May 2012
