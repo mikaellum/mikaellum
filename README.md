@@ -146,6 +146,19 @@ The STM32 work builds the fundamentals of a sensor-based embedded device: readin
 - **BTLE bridge** — UART-to-BTLE character loopback and streaming accelerometer data to a web device CLI
 - **Fixed-point DSP** — moving-average → fixed-point FIR, offset/scale calibration in Q-format, plus code-size and processing-time tradeoffs vs. floating point
 
+<details>
+<summary><strong>Stills</strong></summary>
+
+![Nucleo bench setup](images/stm32-nucleo-bench-setup.jpg)
+
+![SPI LIS3DH logic decode](images/stm32-nucleo-spi-lis3dh.jpg)
+
+![Accelerometer free-rotation](images/stm32-nucleo-accel-orientation.jpg)
+
+![Fixed-point calibrated accel UART](images/stm32-nucleo-fixed-point-accel.png)
+
+</details>
+
 **Xilinx Zynq — AXI-Stream I2S audio DSP**
 
 This project creates a live digital-audio path inside an FPGA—a chip whose internal hardware can be configured for a specific job. Audio enters the board, passes through selectable filters that change which frequencies are heard, and plays back in real time. Bench measurements and listening tests were used to verify clean operation.
@@ -155,6 +168,21 @@ This project creates a live digital-audio path inside an FPGA—a chip whose int
 - **Hardware audio pass-through** — AD3 scope validation of clean sine pass-through (matched frequencies, no glitches) plus time- and frequency-domain loopback / noise-floor checks
 - **Selectable FIR filters** — button-selected low-pass, high-pass, band-pass, and band-stop FIR blocks (per audio channel) inserted between record and play FIFOs
 - **System verification** — spectrum sweeps, two-tone scope captures, Bode / attenuation plots, and real music/speech listening checks across all four filter modes
+
+<details>
+<summary><strong>Stills</strong></summary>
+
+![Vivado Zynq I2S + FIR block design](images/fpga-zynq-i2s-fir-block-design.png)
+
+![AXI-Stream I2S simulation](images/fpga-axis-i2s-sim-waveform.png)
+
+![AD3 audio pass-through](images/fpga-ad3-audio-passthrough.png)
+
+![Spectrum sweep passthrough](images/fpga-spectrum-sweep-passthrough.png)
+
+![FIR filter Bode (dB)](images/fpga-fir-bode-db.png)
+
+</details>
 
 **Xilinx Zynq — FPGA-based machine vision (Pcam 5C)**
 
@@ -167,24 +195,6 @@ This project connects a camera directly to an FPGA and displays the live picture
 
 <details>
 <summary><strong>Stills</strong></summary>
-
-![Nucleo bench setup](images/stm32-nucleo-bench-setup.jpg)
-
-![SPI LIS3DH logic decode](images/stm32-nucleo-spi-lis3dh.jpg)
-
-![Accelerometer free-rotation](images/stm32-nucleo-accel-orientation.jpg)
-
-![Fixed-point calibrated accel UART](images/stm32-nucleo-fixed-point-accel.png)
-
-![Vivado Zynq I2S + FIR block design](images/fpga-zynq-i2s-fir-block-design.png)
-
-![AXI-Stream I2S simulation](images/fpga-axis-i2s-sim-waveform.png)
-
-![AD3 audio pass-through](images/fpga-ad3-audio-passthrough.png)
-
-![Spectrum sweep passthrough](images/fpga-spectrum-sweep-passthrough.png)
-
-![FIR filter Bode (dB)](images/fpga-fir-bode-db.png)
 
 ![Zybo Pcam HDMI passthrough](images/fpga-vision-zybo-pcam-hdmi-passthrough.png)
 
